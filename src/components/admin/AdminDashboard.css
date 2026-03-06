@@ -1,0 +1,89 @@
+.admin-container {
+  padding: 20px;
+}
+
+.admin-header {
+  margin-bottom: 30px;
+}
+
+.checkbox-container {
+  margin-bottom: 20px;
+}
+
+.checkbox-container label {
+  margin-left: 5px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.admin-table th {
+  background: #2c3e50;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 500;
+}
+
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.admin-table tr:hover {
+  background: #f5f5f5;
+}
+
+.status-active {
+  color: green;
+  font-weight: bold;
+}
+
+.status-inactive {
+  color: red;
+  font-weight: bold;
+}
+
+.status-open {
+  color: green;
+  font-weight: bold;
+}
+
+.status-closed {
+  color: orange;
+  font-weight: bold;
+}
+
+.admin-btn {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.admin-btn-activate {
+  background: #28a745;
+  color: white;
+}
+
+.admin-btn-deactivate {
+  background: #dc3545;
+  color: white;
+}
+
+.admin-btn:hover {
+  opacity: 0.9;
+}
+
+.section-title {
+  margin: 30px 0 15px 0;
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+}
